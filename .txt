@@ -1,0 +1,12 @@
+micro-service
+-API Gateway: http://localhost:3000
+-User Servie: http://localhost:3001
+-product Service: http://localhost:3002
+
++User service
++mkdir user-service
+packages: npm i express cors morgan 
+
+
++mkdir api-gateway
+npm i cors express morgan http-proxy-middleware
